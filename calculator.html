@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <div id="calculator">
+            <input type="text" placeholder="0" readonly id="display">
+            <button onclick="allClear()">AC</button>
+            <button class="op" onclick="deleteOne()"><i class="fa-solid fa-delete-left"></i></button>
+            <button class="op" onclick="show('%')"><i class="fa-solid fa-percent"></i></button>
+            <button class="op" onclick="show('/')"><i class="fa-solid fa-divide"></i></button>
+            <button class="num" onclick="show(7)">7</button>
+            <button class="num" onclick="show(8)">8</button>
+            <button class="num" onclick="show(9)">9</button>
+            <button class="op" onclick="show('*')"><i class="fa-solid fa-xmark"></i></button>
+            <button class="num" onclick="show(4)">4</button>
+            <button class="num" onclick="show(5)">5</button>
+            <button class="num" onclick="show(6)">6</button>
+            <button class="op" onclick="show('-')"><i class="fa-solid fa-minus"></i></button>
+            <button class="num" onclick="show(1)">1</button>
+            <button class="num" onclick="show(2)">2</button>
+            <button class="num" onclick="show(3)">3</button>
+            <button class="op" onclick="show('+')"><i class="fa-solid fa-plus"></i></button>
+            <button class="num" onclick="show('00')">00</button>
+            <button class="num" onclick="show(0)">0</button>
+            <button class="num" onclick="show('.')">.</button>
+            <button class="op" onclick="result()"><i class="fa-solid fa-equals"></i></button>
+        </div>
+    </main>
+    <script src="calculator.js"></script>
+</body>
+
+</html>

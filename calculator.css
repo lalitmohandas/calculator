@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 500px;
+    grid-template-rows: 500px;
+    place-content: center;
+}
+#calculator{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+}
+#calculator input{
+    grid-column: 1/5;
+    padding-right: 10px;
+    text-align: end;
+    font-size: 30px;
+}
+#calculator button{
+    border-radius:10px;
+    border: none;
+    border: 1px solid black;
+}
+.op{
+    color: orange;
+}
+button i{
+    font-size: 20px;
+}
+.num{
+    font-weight: bold;
+}
